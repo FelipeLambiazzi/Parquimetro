@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+  font-size: 2.3rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.info {
+  text-align: center;
+  color: white;
+  margin-bottom: 24px;
+  font-size: 1rem;
+  line-height: 1.7;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.parquimetro {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  padding: 36px;
+}
+
+.display {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 15px;
+  padding: 28px;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+#tempo {
+  font-size: 3.5rem;
+  color: white;
+  font-weight: bold;
+  font-family: "Courier New", monospace;
+  letter-spacing: 4px;
+}
+
+.inputs {
+  margin-bottom: 28px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.3);
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#calcular {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+#calcular:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+#limpar {
+  background: #f0f0f0;
+  color: #333;
+  border: 2px solid #ddd;
+}
+
+#limpar:hover {
+  background: #e0e0e0;
+  border-color: #999;
+}
+
+.resultado {
+  background: #f9f9f9;
+  border-left: 4px solid #667eea;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+#resultado-texto {
+  color: #333;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .parquimetro {
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  #tempo {
+    font-size: 2.8rem;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+}
