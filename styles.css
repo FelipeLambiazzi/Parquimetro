@@ -73,6 +73,46 @@ label {
   font-size: 0.95rem;
 }
 
+.info {
+  background: rgba(255, 255, 255, 0.14);
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.info h2 {
+  text-align: center;
+  margin-bottom: 14px;
+  font-size: 1.2rem;
+}
+
+.tabela-precos {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tabela-precos li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.tabela-precos strong {
+  background: white;
+  color: #5b3ea8;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
 input {
   width: 100%;
   padding: 12px;
